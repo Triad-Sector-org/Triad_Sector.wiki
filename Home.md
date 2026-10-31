@@ -1,4 +1,4 @@
-Welcome to the Triad_Sector wiki. It documents Triad as it runs today: how to operate its systems, what their moving parts are, and why they are shaped the way they are. Proposals and balance discussion live in GitHub issues and Discord, not here.
+Welcome to the Triad_Sector wiki. It documents Triad as it runs today: how to operate its systems, what their moving parts are, and why they are shaped the way they are. Proposals and balance discussion should go in GitHub issues and Discord, not here.
 
 ## Guides
 
