@@ -20,9 +20,15 @@ MaxDocks = 5; // Triad: 3<5
 ```
 
 ```yaml
-# Triad: freighters need the wider dock
-dockSize: 5
+# Triad: description here
+exampleValue: true
+testValue: 4
 # End Triad
+
+One line changes should have the comment on the modified line itself:
+
+```yaml
+changedValue: true # Triad: false -> true
 ```
 
 When you replace inherited code, comment it out rather than deleting it; the dead lines are what makes a future merge conflict instead of silently reverting you:
