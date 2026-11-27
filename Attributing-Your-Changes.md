@@ -24,6 +24,7 @@ MaxDocks = 5; // Triad: 3<5
 exampleValue: true
 testValue: 4
 # End Triad
+```
 
 One line changes should have the comment on the modified line itself:
 
