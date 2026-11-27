@@ -110,6 +110,14 @@ The code reads partial classes as if they were one file.
 
 Using partial classes massively helps in lessening merge conflicts when the time to merge comes.
 
+For naming schemes, you can name partial systems like this:
+``EntitySystem.Triad``
+``ShipyardSystem.Triad``
+
+For system names that already have a dot suffix, you can name it like this:
+``EntitySystem.Triad.Suffix``
+``GunSystem.Triad.Projectiles``
+
 ## Deleting files from non-wizden forks
 You are allowed to delete files from forks that are not wizden (upstream).
 For example, you could delete a markings prototype file under ``_NF``.
