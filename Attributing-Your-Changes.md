@@ -43,13 +43,18 @@ Delete outright only what wizden itself has already deleted.
 
 ## Adding new files
 
-Original work goes under `_Triad/`. No license header, no fork name in identifiers (no `TriadFooSystem`; the folder and namespace already say it, prototype ids excepted). If you want explicit attribution on your own work:
+Original work goes under `_Triad/`. Large modifications to a non-Triad file can be moved to ``_Triad`` as well.
+
+If you want explicit attribution on your own work:
 
 ```csharp
 // SPDX-FileCopyrightText: 2026 Your Name
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 ```
+
+## Modifying non-Triad systems, prototypes, and components
+
 
 ## Deleting files from non-wizden forks
 You are allowed to delete files from forks that are not wizden (upstream).
