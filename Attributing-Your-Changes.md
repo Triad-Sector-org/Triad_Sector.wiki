@@ -54,7 +54,65 @@ If you want explicit attribution on your own work:
 ```
 
 ## Modifying non-Triad systems, prototypes, and components
+Wherever possible, modifications to the systems/components of other forks should use partial classes.
 
+Instead of modifying it outright:
+```cs
+using Content.Shared.Damage.Prototypes;
+using Robust.Shared.Audio;
+using Robust.Shared.GameStates;
+using Robust.Shared.Prototypes;
+using Robust.Shared.Serialization;
+
+namespace Content.Shared.Turrets;
+
+/// <summary>
+/// Attached to turrets that can be toggled between an inactive and active state
+/// </summary>
+[RegisterComponent, NetworkedComponent, AutoGenerateComponentState]
+[Access(typeof(SharedDeployableTurretSystem))]
+public sealed partial class DeployableTurretComponent : Component
+{
+    /// <summary>
+    /// Whether the turret is toggled 'on' or 'off'
+    /// </summary>
+    [DataField, AutoNetworkedField]
+    public bool Enabled = false;
+
+    // Triad Start - Start enabled for turrets
+    /// <summary>
+    /// Whether the turret is starts on.
+    /// </summary>
+    [DataField, AutoNetworkedField]
+    public bool StartEnabled = false;
+    // Triad End
+
+    /// <summary>
+    /// Whether the turret is currently broken
+    /// </summary>
+    [DataField, AutoNetworkedField]
+    public bool Broken = false;
+}
+```
+
+Use a partial class instead, like this:
+
+```cs
+namespace Content.Shared.Turrets;
+
+public sealed partial class DeployableTurretComponent : Component
+{
+    /// <summary>
+    /// Whether the turret is starts on.
+    /// </summary>
+    [DataField, AutoNetworkedField]
+    public bool StartEnabled = false;
+}
+```
+
+The code reads partial classes as if they were one file.
+
+Using partial classes massively helps in lessening merge conflicts when the time to merge comes.
 
 ## Deleting files from non-wizden forks
 You are allowed to delete files from forks that are not wizden (upstream).
