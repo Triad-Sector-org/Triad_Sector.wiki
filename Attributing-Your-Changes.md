@@ -58,7 +58,7 @@ Wherever possible, modifications to the systems/components of other forks should
 
 Instead of modifying it outright:
 ```cs
-using ...
+using Foo;
 
 namespace Content.Shared.Turrets;
 
