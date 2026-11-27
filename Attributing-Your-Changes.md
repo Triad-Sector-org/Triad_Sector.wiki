@@ -122,10 +122,10 @@ EntitySystem.Triad.Suffix
 GunSystem.Triad.Projectiles
 ```
 
-Components do not need their names changed on the ``_Triad`` side. You can call them as they were:
+Components and prototypes do not need their names changed on the ``_Triad`` side. You can name them as they were:
 ```
-ExampleComponent
 GunComponent
+SpeciesPrototype
 ```
 
 ## Deleting files from non-wizden forks
