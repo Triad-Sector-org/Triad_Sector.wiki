@@ -32,7 +32,7 @@ One line changes should have the comment on the modified line itself:
 changedValue: true # Triad: false -> true
 ```
 
-When you replace inherited code, comment it out rather than deleting it. The dead lines are what makes a future merge conflict instead of silently reverting you:
+When you replace inherited code, comment it out rather than deleting it. The dead lines are what makes a future merge conflict:
 
 ```csharp
 // Triad: removed — collision masks now come from the recipe
