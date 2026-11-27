@@ -122,6 +122,12 @@ EntitySystem.Triad.Suffix
 GunSystem.Triad.Projectiles
 ```
 
+Components do not need their names changed on the ``_Triad`` side. You can call them as they were:
+```
+ExampleComponent
+GunComponent
+```
+
 ## Deleting files from non-wizden forks
 You are allowed to delete files from forks that are not wizden (upstream).
 For example, you could delete a markings prototype file under ``_NF``.
